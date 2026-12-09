@@ -1,18 +1,3 @@
-<div align="center">
-  <h2>💦 AI & Full Stack Engineer | Systems Architecture 💦</h2>
-</div>
-
-I’m a senior software engineer with 7+ years of experience building scalable web, mobile, cloud, AI, and automation solutions.
-
-I help startups and businesses turn ideas into secure, reliable products—from planning and development to deployment and scaling.
-
-My expertise includes SaaS platforms, mobile apps, APIs, e-commerce, AI assistants, workflow automation, and cloud systems.
-
-If you need a reliable developer to build or scale your product, I’m ready to help
-
-<br/>
-
-
 <div style="display: flex; align-items: flex-start; justify-content: center">
 <table align="center">
 <tr>
